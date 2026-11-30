@@ -39,6 +39,7 @@
   var viewport = dialog.querySelector('.lightbox-viewport');
   var track = dialog.querySelector('.lightbox-track');
   var closeBtn = dialog.querySelector('.lightbox-close');
+  if (!viewport || !track || !closeBtn) return; // page and script out of step: links still open the image
   var index = 0;
 
   // One slide per screenshot; full-size files load only when near the current one
@@ -93,7 +94,13 @@
   links.forEach(function (link, i) {
     link.addEventListener('click', function (e) {
       e.preventDefault();
-      open(i);
+      try {
+        open(i);
+      } catch (err) {
+        // never leave a dead click: fall back to opening the image itself
+        if (dialog.open) dialog.close();
+        window.location.href = link.href;
+      }
     });
   });
 
