@@ -178,9 +178,6 @@ a.phone:hover { transform: translateY(-6px); }
 .site-footer .brand { color: var(--on-deep); }
 .site-footer .brand img { width: 28px; }
 .site-footer .brand span { font-size: .92rem; }
-.footer-links { display: flex; gap: 20px; }
-.footer-links a { text-decoration: none; }
-.footer-links a:hover { color: var(--on-deep); }
 .site-footer p { margin: 0; }
 
 /* ---------- AirDream page ---------- */

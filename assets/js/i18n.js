@@ -12,7 +12,7 @@
 
     // Home
     'home.title':  { en: 'INDIGO WHALE', ja: 'INDIGO WHALE', 'zh-Hans': 'INDIGO WHALE', 'zh-Hant': 'INDIGO WHALE' },
-    'home.h1':     { en: 'Apps you’ll want to keep around', ja: 'ずっと使い続けたくなるアプリ', 'zh-Hans': '让人想一直用下去的应用', 'zh-Hant': '讓人想一直用下去的 App' },
+    'home.h1':     { en: 'Like a whale, swimming quietly', ja: '静かに泳ぐクジラのように', 'zh-Hans': '像一头安静游动的鲸鱼', 'zh-Hant': '像一頭安靜游動的鯨魚' },
     'home.lead':   { en: 'Hi, this is INDIGO WHALE.', ja: 'こんにちは、INDIGO WHALEです。', 'zh-Hans': '你好，我们是 INDIGO WHALE。', 'zh-Hant': '你好，我們是 INDIGO WHALE。' },
     'home.about1': { en: 'Our name comes from a whale drifting slowly through a deep indigo sea. Rather than putting out lots of apps quickly, we’d like to make one at a time and keep polishing it, so it becomes something you keep close for a long while.',
                      ja: '名前は、深い藍色の海をゆったり泳ぐクジラから付けました。たくさん、早く出すよりも、ひとつずつ丁寧に手を入れながら、長くそばに置いて使えるアプリを作りたいと思っています。',
