@@ -5,28 +5,26 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>페이지를 찾을 수 없습니다 | INDIGO WHALE</title>
+  <title data-i18n="nf.title">페이지를 찾을 수 없습니다 | INDIGO WHALE</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050b1c">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/logo/favicon-512.png">
   <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="/" class="brand">
-        <img src="/assets/logo/indigowhale_logo_white.png" alt="INDIGO WHALE" width="987" height="110" class="brand-logo">
-      </a>
+  <main class="lost stardust">
+    <div class="wrap">
+      <img src="/assets/logo/logo-night.jpg" alt="INDIGO WHALE" width="800" height="560">
+      <h1 data-i18n="nf.h1">앗, 페이지를 찾을 수 없어요.</h1>
+      <p data-i18n="nf.p">주소가 바뀌었거나 없는 페이지예요. 처음 화면으로 돌아가 볼까요?</p>
+      <a href="/" class="btn" data-i18n="nf.btn">처음으로</a>
     </div>
-  </header>
-  <section class="hero hero-full">
-    <div class="container hero-inner">
-      <p class="eyebrow">404</p>
-      <h1>앗, 페이지를 찾을 수 없어요.</h1>
-      <p class="lead">주소가 바뀌었거나 없는 페이지예요. 처음 화면으로 돌아가 볼까요?</p>
-      <div class="hero-actions"><a href="/" class="btn">처음으로</a></div>
-    </div>
-  </section>
+  </main>
+  <script src="/assets/js/i18n.js"></script>
 </body>
 </html>

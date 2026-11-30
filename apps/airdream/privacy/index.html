@@ -17,34 +17,42 @@
   <meta property="og:url" content="https://indigowhale88.github.io/apps/airdream/privacy/">
   <meta property="og:image" content="https://indigowhale88.github.io/apps/airdream/img/feature.jpg">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#1a1c5c">
+  <meta name="theme-color" content="#f8fafd">
   <link rel="icon" type="image/png" href="/apps/airdream/img/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-  <header class="site-header scrolled solid" id="top">
-    <div class="container nav">
-      <a href="/" class="brand">
-        <img src="/assets/logo/indigowhale_logo_white.png" alt="INDIGO WHALE" width="987" height="110" class="brand-logo">
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="/" class="brand" aria-label="INDIGO WHALE 처음으로">
+        <img src="/assets/logo/mark.png" alt="" width="394" height="284">
+        <span>INDIGO WHALE</span>
       </a>
-      <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="nav-menu" class="nav-menu">
-        <a href="/#about">소개</a>
-        <a href="/#apps">앱</a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="/#about" data-i18n="nav.about">소개</a>
+        <a href="/#apps" data-i18n="nav.apps">앱</a>
+        <label class="lang-picker">
+          <span class="sr-only">Language</span>
+          <select aria-label="Language / 언어">
+            <option value="ko" lang="ko">한국어</option>
+            <option value="en" lang="en">English</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          </select>
+        </label>
       </nav>
     </div>
   </header>
 
-  <main class="section policy">
-    <div class="container prose">
-      <p class="crumbs"><a href="/apps/airdream/">← AirDream</a> · <a href="#en">English</a></p>
+  <main class="paper">
+    <div class="wrap prose">
+      <p class="crumbs"><a href="/apps/airdream/">← AirDream</a></p>
 
-      <article lang="ko">
+      <article lang="ko" id="ko" class="policy" data-title="AirDream 개인정보 처리방침">
         <h1>AirDream 개인정보 처리방침</h1>
         <p class="meta">시행일: 2026년 11월 22일</p>
 
@@ -74,9 +82,7 @@
         <p>Google Play 스토어의 AirDream 페이지에 있는 개발자 연락처로 문의해 주세요.</p>
       </article>
 
-      <hr>
-
-      <article lang="en" id="en">
+      <article lang="en" id="en" class="policy" data-title="AirDream Privacy Policy">
         <h2 class="policy-title">AirDream Privacy Policy</h2>
         <p class="meta">Effective: November 22, 2026</p>
 
@@ -88,18 +94,117 @@
         <p><strong>Changes.</strong> Changes to this policy will be announced through app updates and on this page.</p>
         <p><strong>Contact.</strong> Please use the developer contact on AirDream's Google Play store page.</p>
       </article>
+
+      <article lang="ja" id="ja" class="policy" data-title="AirDream プライバシーポリシー">
+        <h2 class="policy-title">AirDream プライバシーポリシー</h2>
+        <p class="meta">施行日：2026年11月22日</p>
+        <p class="note">本ポリシーは韓国語版を原文とし、翻訳版と内容が異なる場合は韓国語版が優先されます。</p>
+
+        <h2>収集する個人情報</h2>
+        <p>AirDreamは個人情報を収集せず、インターネットも使用しません。利用者の情報が開発者やその他の場所に送信されることはありません。</p>
+
+        <h2>端末内にのみ保存される情報</h2>
+        <p>搭乗者名（ご自身で入力した場合）、アプリの設定、旅行の記録と保存した旅行、進行中のフライトの状態は、利用者の端末内にのみ保存されます。アプリを削除すると一緒に削除されます。Androidのバックアップを有効にしている場合、これらの情報が利用者ご本人のGoogleアカウントのバックアップに含まれることがありますが、開発者はそれにアクセスできません。</p>
+
+        <h2>使用する権限</h2>
+        <ul>
+          <li>通知：フライトの進行状況を通知で表示するために使用し、初めてフライトを開始するときに許可を求めます。</li>
+          <li>フォアグラウンドサービス（メディア再生）と画面の点灯維持：画面を消したり他のアプリを使ったりしている間も、機内の音とフライトが続くようにするために使用します。</li>
+          <li>マイク、カメラ、位置情報、連絡先、ストレージなど、その他の権限は使用しません。</li>
+        </ul>
+
+        <h2>第三者への提供、広告、分析</h2>
+        <p>個人情報を第三者に提供することはありません。広告や利用状況の分析ツールも組み込んでいません。</p>
+
+        <h2>子ども</h2>
+        <p>子どもを含め、誰の個人情報も収集しません。</p>
+
+        <h2>変更</h2>
+        <p>本ポリシーを変更する場合は、アプリのアップデートとこのページでお知らせします。</p>
+
+        <h2>お問い合わせ</h2>
+        <p>Google PlayストアのAirDreamページに記載されている開発者の連絡先までお問い合わせください。</p>
+      </article>
+
+      <article lang="zh-Hans" id="zh-hans" class="policy" data-title="AirDream 隐私政策">
+        <h2 class="policy-title">AirDream 隐私政策</h2>
+        <p class="meta">生效日期：2026年11月22日</p>
+        <p class="note">本政策以韩文版为准。如译文与韩文版内容不一致，以韩文版为准。</p>
+
+        <h2>收集的个人信息</h2>
+        <p>AirDream 不收集个人信息，也不使用互联网。您的信息不会被发送给开发者或其他任何地方。</p>
+
+        <h2>仅保存在设备上的信息</h2>
+        <p>乘客姓名（如您自行输入）、应用设置、旅行记录和已保存的旅行，以及进行中的航班状态，仅保存在您的设备上，卸载应用时会一并删除。如果您开启了 Android 备份，这些信息可能会包含在您本人的 Google 账号备份中，开发者无法访问。</p>
+
+        <h2>使用的权限</h2>
+        <ul>
+          <li>通知：用于以通知形式显示航班进度，在您首次开始航班时请求授权。</li>
+          <li>前台服务（媒体播放）和保持屏幕常亮：用于在关闭屏幕或使用其他应用时，让机舱声音和航班继续进行。</li>
+          <li>不使用麦克风、相机、位置、通讯录、存储等其他权限。</li>
+        </ul>
+
+        <h2>向第三方提供、广告与分析</h2>
+        <p>我们不会向第三方提供个人信息，应用中也没有加入广告和使用情况分析工具。</p>
+
+        <h2>儿童</h2>
+        <p>我们不收集任何人的个人信息，包括儿童。</p>
+
+        <h2>变更</h2>
+        <p>本政策如有变更，将通过应用更新和本页面进行通知。</p>
+
+        <h2>联系方式</h2>
+        <p>请通过 Google Play 商店中 AirDream 页面上的开发者联系方式与我们联系。</p>
+      </article>
+
+      <article lang="zh-Hant" id="zh-hant" class="policy" data-title="AirDream 隱私權政策">
+        <h2 class="policy-title">AirDream 隱私權政策</h2>
+        <p class="meta">生效日期：2026年11月22日</p>
+        <p class="note">本政策以韓文版為準。如譯文與韓文版內容不一致，以韓文版為準。</p>
+
+        <h2>蒐集的個人資料</h2>
+        <p>AirDream 不蒐集個人資料，也不使用網際網路。您的資料不會傳送給開發者或其他任何地方。</p>
+
+        <h2>僅儲存在裝置上的資料</h2>
+        <p>乘客姓名（若您自行輸入）、應用程式設定、旅行紀錄與已儲存的旅行，以及進行中的航班狀態，僅儲存在您的裝置上，移除應用程式時會一併刪除。若您開啟了 Android 備份，這些資料可能會包含在您本人的 Google 帳戶備份中，開發者無法存取。</p>
+
+        <h2>使用的權限</h2>
+        <ul>
+          <li>通知：用於以通知顯示航班進度，並在您首次開始航班時徵求同意。</li>
+          <li>前景服務（媒體播放）與螢幕恆亮：用於在關閉螢幕或使用其他應用程式時，讓機艙聲音與航班持續進行。</li>
+          <li>不使用麥克風、相機、位置、聯絡人、儲存空間等其他權限。</li>
+        </ul>
+
+        <h2>向第三方提供、廣告與分析</h2>
+        <p>我們不會向第三方提供個人資料，應用程式中也沒有加入廣告與使用分析工具。</p>
+
+        <h2>兒童</h2>
+        <p>我們不蒐集任何人的個人資料，包括兒童。</p>
+
+        <h2>變更</h2>
+        <p>本政策如有變更，將透過應用程式更新與本頁面通知。</p>
+
+        <h2>聯絡方式</h2>
+        <p>請透過 Google Play 商店中 AirDream 頁面上的開發者聯絡方式與我們聯繫。</p>
+      </article>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="wrap footer-inner">
       <a href="/" class="brand">
-        <img src="/assets/logo/indigowhale_logo_white.png" alt="INDIGO WHALE" width="987" height="110" class="brand-logo brand-logo-small">
+        <img src="/assets/logo/mark-white.png" alt="" width="394" height="284">
+        <span>INDIGO WHALE</span>
       </a>
-      <p>&copy; <span id="year">2026</span> INDIGO WHALE. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/apps/airdream/">AirDream</a>
+        <a href="/apps/airdream/privacy/" data-i18n="link.privacy">개인정보 처리방침</a>
+      </div>
+      <p>&copy; <span id="year">2026</span> INDIGO WHALE</p>
     </div>
   </footer>
 
   <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/i18n.js"></script>
 </body>
 </html>

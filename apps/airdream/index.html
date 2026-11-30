@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AirDream 에어드림 | 기내 소리 비행 앱</title>
+  <title data-i18n="ad.title">AirDream 에어드림 | 기내 소리 비행 앱</title>
   <meta name="description" content="AirDream은 집에서 비행기를 타 보는 Android 앱이에요. 표를 끊으면 실제 비행시간 동안 기내 소리가 나오고 창밖 풍경이 바뀌어요. 공부할 때나 잠들기 전에 틀어 두기 좋아요.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://indigowhale88.github.io/apps/airdream/">
@@ -36,57 +36,72 @@
     "publisher": { "@type": "Organization", "name": "INDIGO WHALE", "url": "https://indigowhale88.github.io/" }
   }
   </script>
-  <meta name="theme-color" content="#1a1c5c">
+  <meta name="theme-color" content="#f8fafd">
   <link rel="icon" type="image/png" href="/apps/airdream/img/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-  <header class="site-header scrolled solid" id="top">
-    <div class="container nav">
-      <a href="/" class="brand">
-        <img src="/assets/logo/indigowhale_logo_white.png" alt="INDIGO WHALE" width="987" height="110" class="brand-logo">
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="/" class="brand" aria-label="INDIGO WHALE 처음으로">
+        <img src="/assets/logo/mark.png" alt="" width="394" height="284">
+        <span>INDIGO WHALE</span>
       </a>
-      <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="nav-menu" class="nav-menu">
-        <a href="/#about">소개</a>
-        <a href="/#apps">앱</a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="/#about" data-i18n="nav.about">소개</a>
+        <a href="/#apps" data-i18n="nav.apps">앱</a>
+        <label class="lang-picker">
+          <span class="sr-only">Language</span>
+          <select aria-label="Language / 언어">
+            <option value="ko" lang="ko">한국어</option>
+            <option value="en" lang="en">English</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          </select>
+        </label>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="app-hero">
-      <div class="container app-hero-inner">
-        <img src="img/icon.png" alt="AirDream 앱 아이콘" width="128" height="128" class="app-icon">
-        <div>
-          <p class="eyebrow">Android 앱</p>
-          <h1>AirDream</h1>
-          <p class="lead">집에서 비행기를 타 보는 앱이에요. 표를 끊고 출발하면 기내 소리가 흘러나오고, 창밖으로 구름이 천천히 지나가요.</p>
-          <div class="hero-actions">
-            <span class="btn btn-light btn-static">Google Play 출시 예정</span>
-            <a href="privacy/" class="btn btn-ghost">개인정보 처리방침</a>
+    <section class="app-surface">
+      <div class="wrap feature">
+        <div data-reveal>
+          <div class="feature-head">
+            <img src="img/icon.png" alt="AirDream 앱 아이콘" width="256" height="256">
+            <h1>AirDream</h1>
           </div>
+          <span class="pill" data-i18n="ad.pill">Android · Google Play 출시 예정</span>
+          <p class="lead" data-i18n="ad.lead">집에서 비행기를 타 보는 앱이에요. 표를 끊고 출발하면 기내 소리가 흘러나오고, 창밖으로 구름이 천천히 지나가요.</p>
+          <div class="feature-links">
+            <a href="#screens" class="btn" data-i18n="ad.cta">화면 둘러보기</a>
+            <a href="privacy/" class="text-link" data-i18n="link.privacy">개인정보 처리방침</a>
+          </div>
+        </div>
+        <div class="window">
+          <img src="img/window.jpg" data-i18n-alt="ad.windowAlt" alt="비행기 창밖으로 보이는 노을과 날개" width="586" height="1000">
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container prose prose-left">
-        <h2>만든 이유</h2>
-        <p>비행기만 타면 이상하게 잠이 잘 오지 않나요? 아마 엔진이 내는 그 낮은 웅웅 소리 덕분일 거예요. 그 소리를 집에서도 듣고 싶어서 만들게 됐어요.</p>
-        <p>출발지와 도착지를 고르면 실제 비행시간만큼 비행이 이어져요. 서울에서 뉴욕이면 14시간쯤, 제주면 한 시간 조금 넘게 걸려요. 그동안 공부를 해도 좋고, 일을 해도 좋고, 그냥 푹 자도 좋아요.</p>
+    <section class="tide">
+      <div class="wrap">
+        <div class="letter" data-reveal>
+          <h2>WHY</h2>
+          <p data-i18n="ad.why1">비행기만 타면 이상하게 잠이 잘 오지 않나요? 아마 엔진이 내는 그 낮은 웅웅 소리 덕분일 거예요. 그 소리를 집에서도 듣고 싶어서 만들게 됐어요.</p>
+          <p data-i18n="ad.why2">출발지와 도착지를 고르면 실제 비행시간만큼 비행이 이어져요. 서울에서 뉴욕이면 14시간쯤, 제주면 한 시간 조금 넘게 걸려요. 그동안 공부를 해도 좋고, 일을 해도 좋고, 그냥 푹 자도 좋아요.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section section-alt">
-      <div class="container">
-        <h2>화면</h2>
-        <div class="shots" tabindex="0" aria-label="앱 화면 (옆으로 넘겨 보기)">
+    <section id="screens" class="deep stardust">
+      <div class="wrap">
+        <h2 class="section-label">SCREENS</h2>
+        <div class="shots" tabindex="0" aria-label="앱 화면, 옆으로 넘겨 보세요">
           <img src="img/1_home.webp" alt="홈 화면" width="540" height="960" loading="lazy">
           <img src="img/2_ticket.webp" alt="탑승권 화면" width="540" height="960" loading="lazy">
           <img src="img/3_window_day.webp" alt="낮 창문 화면" width="540" height="960" loading="lazy">
@@ -96,55 +111,56 @@
           <img src="img/7_map_night.webp" alt="밤 위성지도 화면" width="540" height="960" loading="lazy">
           <img src="img/8_records.webp" alt="여행 기록 화면" width="540" height="960" loading="lazy">
         </div>
-      </div>
-    </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>할 수 있는 것</h2>
-        <div class="cards">
-          <article class="card">
-            <h3>탑승권</h3>
-            <p>지도나 목록에서 공항을 고르고 항공편을 선택하면 탑승권이 나와요. 탑승권을 손으로 쭉 뜯으면 출발이에요.</p>
-          </article>
-          <article class="card">
-            <h3>창밖 풍경</h3>
-            <p>이륙부터 착륙까지 창밖을 구경할 수 있어요. 화면을 끌면 고개를 돌리듯 보는 방향이 바뀌어요.</p>
-          </article>
-          <article class="card">
-            <h3>날씨와 시간대</h3>
-            <p>맑음, 비, 눈, 뇌우 중에 고르고 낮, 저녁, 새벽, 밤도 정할 수 있어요. 구름 양도 따로 바꿀 수 있고요.</p>
-          </article>
-          <article class="card">
-            <h3>소리</h3>
-            <p>엔진 소리에 이착륙 소리, 빗소리, 멀리서 우르릉 하는 천둥소리가 섞여요. 화면을 꺼도 소리는 계속 나와요.</p>
-          </article>
-          <article class="card">
-            <h3>지도</h3>
-            <p>지금 어디쯤 날고 있는지 지도에서 확인할 수 있어요.</p>
-          </article>
-          <article class="card">
-            <h3>기록</h3>
-            <p>다녀온 비행은 기록으로 남아요. 마음에 드는 항공편은 저장해 뒀다가 다시 타면 돼요.</p>
-          </article>
-          <article class="card">
-            <h3>인터넷 없이</h3>
-            <p>인터넷을 쓰지 않고 개인정보도 모으지 않아요. 광고도 없으니 마음 편히 쓰세요.</p>
-          </article>
+        <div class="things" data-reveal>
+          <div class="thing">
+            <h3 data-i18n="ad.t1">탑승권</h3>
+            <p data-i18n="ad.t1p">지도나 목록에서 공항을 고르고 항공편을 선택하면 탑승권이 나와요. 탑승권을 손으로 쭉 뜯으면 출발이에요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t2">창밖 풍경</h3>
+            <p data-i18n="ad.t2p">이륙부터 착륙까지 창밖을 구경할 수 있어요. 화면을 끌면 고개를 돌리듯 보는 방향이 바뀌어요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t3">날씨와 시간대</h3>
+            <p data-i18n="ad.t3p">맑음, 비, 눈, 뇌우 중에 고르고 낮, 저녁, 새벽, 밤도 정할 수 있어요. 구름 양도 따로 바꿀 수 있고요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t4">소리</h3>
+            <p data-i18n="ad.t4p">엔진 소리에 이착륙 소리, 빗소리, 멀리서 우르릉 하는 천둥소리가 섞여요. 화면을 꺼도 소리는 계속 나와요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t5">지도</h3>
+            <p data-i18n="ad.t5p">지금 어디쯤 날고 있는지 지도에서 확인할 수 있어요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t6">기록</h3>
+            <p data-i18n="ad.t6p">다녀온 비행은 기록으로 남아요. 마음에 드는 항공편은 저장해 뒀다가 다시 타면 돼요.</p>
+          </div>
+          <div class="thing">
+            <h3 data-i18n="ad.t7">인터넷 없이</h3>
+            <p data-i18n="ad.t7p">인터넷을 쓰지 않고 개인정보도 모으지 않아요. 광고도 없으니 마음 편히 쓰세요.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="wrap footer-inner">
       <a href="/" class="brand">
-        <img src="/assets/logo/indigowhale_logo_white.png" alt="INDIGO WHALE" width="987" height="110" class="brand-logo brand-logo-small">
+        <img src="/assets/logo/mark-white.png" alt="" width="394" height="284">
+        <span>INDIGO WHALE</span>
       </a>
-      <p>&copy; <span id="year">2026</span> INDIGO WHALE. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/apps/airdream/">AirDream</a>
+        <a href="/apps/airdream/privacy/" data-i18n="link.privacy">개인정보 처리방침</a>
+      </div>
+      <p>&copy; <span id="year">2026</span> INDIGO WHALE</p>
     </div>
   </footer>
 
   <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/i18n.js"></script>
 </body>
 </html>
