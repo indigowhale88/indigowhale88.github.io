@@ -82,8 +82,8 @@
             <a href="privacy/" class="text-link" data-i18n="link.privacy">개인정보 처리방침</a>
           </div>
         </div>
-        <div class="window">
-          <img src="img/window.jpg" data-i18n-alt="ad.windowAlt" alt="비행기 창밖으로 보이는 노을과 날개" width="586" height="1000">
+        <div class="phone">
+          <img src="img/phone.webp" data-i18n-alt="ad.windowAlt" alt="AirDream 첫 화면. 지구본 위에 서울에서 뉴욕까지 가는 항로와 항공편 목록이 보여요" width="768" height="1536">
         </div>
       </div>
     </section>
@@ -101,15 +101,15 @@
     <section id="screens" class="deep stardust">
       <div class="wrap">
         <h2 class="section-label">SCREENS</h2>
-        <div class="shots" tabindex="0" aria-label="앱 화면, 옆으로 넘겨 보세요">
-          <img src="img/1_home.webp" alt="홈 화면" width="540" height="960" loading="lazy">
-          <img src="img/2_ticket.webp" alt="탑승권 화면" width="540" height="960" loading="lazy">
-          <img src="img/3_window_day.webp" alt="낮 창문 화면" width="540" height="960" loading="lazy">
-          <img src="img/4_evening.webp" alt="저녁 창문 화면" width="540" height="960" loading="lazy">
-          <img src="img/5_runway_rain.webp" alt="비 오는 활주로 화면" width="540" height="960" loading="lazy">
-          <img src="img/6_map_day.webp" alt="낮 위성지도 화면" width="540" height="960" loading="lazy">
-          <img src="img/7_map_night.webp" alt="밤 위성지도 화면" width="540" height="960" loading="lazy">
-          <img src="img/8_records.webp" alt="여행 기록 화면" width="540" height="960" loading="lazy">
+        <div class="shots" tabindex="0" aria-label="앱 화면, 옆으로 넘겨 보세요" data-i18n-label="shots.label">
+          <a class="shot" href="img/full/1_home.webp" data-lightbox><img src="img/1_home.webp" data-i18n-alt="shot.1" alt="홈 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/2_ticket.webp" data-lightbox><img src="img/2_ticket.webp" data-i18n-alt="shot.2" alt="탑승권 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/3_window_day.webp" data-lightbox><img src="img/3_window_day.webp" data-i18n-alt="shot.3" alt="낮 창문 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/4_evening.webp" data-lightbox><img src="img/4_evening.webp" data-i18n-alt="shot.4" alt="저녁 창문 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/5_runway_rain.webp" data-lightbox><img src="img/5_runway_rain.webp" data-i18n-alt="shot.5" alt="비 오는 활주로 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/6_map_day.webp" data-lightbox><img src="img/6_map_day.webp" data-i18n-alt="shot.6" alt="낮 위성지도 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/7_map_night.webp" data-lightbox><img src="img/7_map_night.webp" data-i18n-alt="shot.7" alt="밤 위성지도 화면" width="540" height="960" loading="lazy"></a>
+          <a class="shot" href="img/full/8_records.webp" data-lightbox><img src="img/8_records.webp" data-i18n-alt="shot.8" alt="여행 기록 화면" width="540" height="960" loading="lazy"></a>
         </div>
 
         <div class="things" data-reveal>
@@ -146,6 +146,11 @@
     </section>
   </main>
 
+  <dialog class="lightbox" aria-label="화면 크게 보기" data-i18n-label="ui.viewer">
+    <button type="button" class="lightbox-close" aria-label="닫기" data-i18n-label="ui.close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <img class="lightbox-img" alt="">
+  </dialog>
+
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a href="/" class="brand">
@@ -162,5 +167,6 @@
 
   <script src="/assets/js/main.js"></script>
   <script src="/assets/js/i18n.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
 </body>
 </html>

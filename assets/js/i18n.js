@@ -52,7 +52,7 @@
                      'zh-Hans': '一款在家就能坐飞机的应用。买好机票出发，机舱的声音缓缓响起，窗外的云慢慢飘过。',
                      'zh-Hant': '一款在家就能搭飛機的 App。買好機票出發，機艙的聲音緩緩響起，窗外的雲慢慢飄過。' },
     'ad.cta':      { en: 'Look around', ja: '画面を見てみる', 'zh-Hans': '看看界面', 'zh-Hant': '看看畫面' },
-    'ad.windowAlt':{ en: 'Sunset and a wing seen through an airplane window', ja: '飛行機の窓から見える夕焼けと翼', 'zh-Hans': '从飞机舷窗看到的晚霞和机翼', 'zh-Hant': '從飛機窗外看到的晚霞與機翼' },
+    'ad.windowAlt':{ en: 'AirDream home screen: a globe showing the route from Seoul to New York, with a list of flights', ja: 'AirDreamのホーム画面。地球儀の上にソウルからニューヨークへの航路と便の一覧が表示されています', 'zh-Hans': 'AirDream 首页：地球仪上显示从首尔到纽约的航线和航班列表', 'zh-Hant': 'AirDream 首頁：地球儀上顯示從首爾到紐約的航線與航班列表' },
     'ad.why1':     { en: 'Ever notice how easy it is to fall asleep on a plane? It’s probably that low hum of the engines. We wanted to hear that sound at home, so we made this app.',
                      ja: '飛行機に乗ると、なぜかよく眠れませんか？きっとエンジンの低いゴーッという音のおかげです。その音を家でも聞きたくて、このアプリを作りました。',
                      'zh-Hans': '一坐上飞机就特别容易睡着，对吧？大概是因为引擎那低沉的嗡嗡声。想在家里也听到这个声音，所以做了这款应用。',
@@ -93,6 +93,19 @@
                 ja: 'インターネットを使わず、個人情報も集めません。広告もないので、安心して使ってください。',
                 'zh-Hans': '不使用网络，也不收集个人信息。没有广告，放心使用吧。',
                 'zh-Hant': '不使用網路，也不蒐集個人資料。沒有廣告，放心使用吧。' },
+
+    // Screens gallery and viewer
+    'shots.label': { en: 'App screens, swipe sideways', ja: 'アプリの画面。横にスワイプしてご覧ください', 'zh-Hans': '应用界面，左右滑动查看', 'zh-Hant': 'App 畫面，左右滑動查看' },
+    'shot.1': { en: 'Home screen', ja: 'ホーム画面', 'zh-Hans': '首页', 'zh-Hant': '首頁' },
+    'shot.2': { en: 'Boarding pass screen', ja: '搭乗券の画面', 'zh-Hans': '登机牌界面', 'zh-Hant': '登機證畫面' },
+    'shot.3': { en: 'Window view by day', ja: '昼の窓の画面', 'zh-Hans': '白天的窗外画面', 'zh-Hant': '白天的窗外畫面' },
+    'shot.4': { en: 'Window view in the evening', ja: '夕方の窓の画面', 'zh-Hans': '傍晚的窗外画面', 'zh-Hant': '傍晚的窗外畫面' },
+    'shot.5': { en: 'Runway in the rain', ja: '雨の滑走路の画面', 'zh-Hans': '雨中跑道画面', 'zh-Hant': '雨中跑道畫面' },
+    'shot.6': { en: 'Satellite map by day', ja: '昼の衛星地図の画面', 'zh-Hans': '白天的卫星地图', 'zh-Hant': '白天的衛星地圖' },
+    'shot.7': { en: 'Satellite map at night', ja: '夜の衛星地図の画面', 'zh-Hans': '夜晚的卫星地图', 'zh-Hant': '夜晚的衛星地圖' },
+    'shot.8': { en: 'Trip log screen', ja: '旅の記録の画面', 'zh-Hans': '旅行记录界面', 'zh-Hant': '旅行紀錄畫面' },
+    'ui.viewer': { en: 'Enlarged screen', ja: '画面の拡大表示', 'zh-Hans': '放大查看界面', 'zh-Hant': '放大檢視畫面' },
+    'ui.close': { en: 'Close', ja: '閉じる', 'zh-Hans': '关闭', 'zh-Hant': '關閉' },
 
     // 404
     'nf.title': { en: 'Page not found | INDIGO WHALE', ja: 'ページが見つかりません | INDIGO WHALE', 'zh-Hans': '找不到页面 | INDIGO WHALE', 'zh-Hant': '找不到頁面 | INDIGO WHALE' },
@@ -135,6 +148,8 @@
 
   var textEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
   var altEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-alt]'));
+  var labelEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-label]'));
+  labelEls.forEach(function (el) { el.setAttribute('data-ko-label', el.getAttribute('aria-label') || ''); });
   textEls.forEach(function (el) { el.setAttribute('data-ko', el.textContent); });
   altEls.forEach(function (el) { el.setAttribute('data-ko-alt', el.getAttribute('alt') || ''); });
 
@@ -151,6 +166,10 @@
     altEls.forEach(function (el) {
       var entry = T[el.getAttribute('data-i18n-alt')];
       el.setAttribute('alt', (lang !== 'ko' && entry && entry[lang]) || el.getAttribute('data-ko-alt'));
+    });
+    labelEls.forEach(function (el) {
+      var entry = T[el.getAttribute('data-i18n-label')];
+      el.setAttribute('aria-label', (lang !== 'ko' && entry && entry[lang]) || el.getAttribute('data-ko-label'));
     });
     if (policies.length) {
       var shown = null;
