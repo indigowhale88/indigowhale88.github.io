@@ -154,9 +154,9 @@
 
   <dialog class="lightbox" aria-label="화면 크게 보기" data-i18n-label="ui.viewer">
     <button type="button" class="lightbox-close" aria-label="닫기" data-i18n-label="ui.close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
-    <button type="button" class="lightbox-nav lightbox-prev" aria-label="이전 화면" data-i18n-label="ui.prev"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
-    <img class="lightbox-img" alt="">
-    <button type="button" class="lightbox-nav lightbox-next" aria-label="다음 화면" data-i18n-label="ui.next"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+    <div class="lightbox-viewport">
+      <div class="lightbox-track"></div>
+    </div>
   </dialog>
 
   <footer class="site-footer">
