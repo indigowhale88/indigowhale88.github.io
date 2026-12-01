@@ -56,7 +56,7 @@ p { margin: 0 0 1.1em; }
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand img { width: 34px; height: auto; }
+.brand img { width: auto; height: 38px; }
 .brand span {
   font-family: var(--serif-latin); font-weight: 500; font-size: 1.05rem;
   letter-spacing: .38em; margin-right: -.38em; white-space: nowrap;
@@ -176,7 +176,7 @@ a.phone:hover { transform: translateY(-6px); }
 }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
 .site-footer .brand { color: var(--on-deep); }
-.site-footer .brand img { width: 28px; }
+.site-footer .brand img { width: auto; height: 32px; }
 .site-footer .brand span { font-size: .92rem; }
 .site-footer p { margin: 0; }
 
